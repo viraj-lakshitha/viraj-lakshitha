@@ -1,7 +1,8 @@
 <h1 align="center">Viraj Lakshitha Bandara</h1>
 
-<h3 align="center">Building Intelligent Systems at Scale | Backend Engineering | Agentic AI | Cloud Infrastructure | [Open Pulse](https://openpulse.cloud) </h3>
-
+```html
+<h3 align="center">Building Intelligent Systems at Scale | Backend Engineering | Agentic AI | Cloud Infrastructure | <a href="https://openpulse.cloud">OpenPulse</a></h3>
+```
 <p align="center">
   MSc (Distinction) · BEng (First Class Honours) · MBA (Reading) · Toronto, Canada
 </p>
