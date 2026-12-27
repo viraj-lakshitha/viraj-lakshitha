@@ -1,14 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="Viraj Lakshitha Bandara">
-</picture>
+<img src="./assets/banner.png" width="100%" alt="Lead Engineer, Backend and AI Systems. Turning LLM demos into production infrastructure.">
 
-**Building intelligent systems at scale.**<br>
-Backend engineering, agentic AI and cloud infrastructure. Toronto, Canada.
+# Viraj Lakshitha Bandara
+
+Building intelligent systems at scale. Toronto, Canada.
 
 [Portfolio](https://virajbandara.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/viraj-lakshitha) &nbsp;·&nbsp; [OpenPulse](https://openpulse.cloud) &nbsp;·&nbsp; [Email](mailto:inforviraj@gmail.com)
-
-<br>
 
 I'm a full-stack engineer with 5 years of experience designing systems that run reliably in production, across fintech and AI-driven SaaS platforms. I focus on asynchronous, event-driven architecture, cloud infrastructure and strong engineering standards, and I take ideas from design through to delivery.
 
