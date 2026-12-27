@@ -1,9 +1,9 @@
 <h1 align="center">Viraj Lakshitha Bandara</h1>
 
-<h3 align="center">Lead Engineer · Backend, DevOps & Cloud Architecture</h3>
+<h3 align="center">Building Intelligent Systems at Scale | Backend Engineering | Agentic AI | Cloud Infrastructure | [Open Pulse](https://openpulse.cloud) </h3>
 
 <p align="center">
-  MSc (Distinction) · BEng (First Class Honours) · Toronto, Canada
+  MSc (Distinction) · BEng (First Class Honours) · MBA (Reading) · Toronto, Canada
 </p>
 
 <p align="center">
@@ -67,11 +67,13 @@ Full-stack engineer with 5 years of experience designing systems that run reliab
 
 ## Education & Research
 
-- **MSc in Big Data Analytics**, Robert Gordon University
-- **BEng (Hons) Software Engineering, First Class Honours**, University of Westminster, London, UK
+- **MSc in Big Data Analytics**, Robert Gordon University, UK
+- **Master of Business Administration (Reading)**, University of Staffordshire, UK
+- **BEng (Hons) Software Engineering, First Class Honours**, University of Westminster, UK
 
 **Publications**
 
+- *A Hybrid Neuro-Symbolic Architecture for Accurate, Explainable, and Safe Medical Conversational AI (2026)*. IEEE 9th International Conference on Machine Learning and Natural Language Processing (MLNLP 2026), IEEE Xplore.
 - *METANO: Metal-Aware InChI-to-IUPAC Transformer with Neuro-Symbolic Oversight* (2025). A hybrid neuro-symbolic framework that improved Top-1 accuracy for inorganic compounds from 0.14 to 0.378. Co-authored with a supervised final-year student. Accepted at a peer-reviewed conference; IEEE publication pending.
 - *An Ontological Approach for Understanding Animal Diseases and Their Symptoms* (2023). IEEE 3rd International Conference on Electrical, Computing, Communications and Mechatronics Engineering, IEEE Xplore.
 
